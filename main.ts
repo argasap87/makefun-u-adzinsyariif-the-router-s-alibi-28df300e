@@ -15,6 +15,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const LINE =
   "Sorry — I saw your boss's face on the call and panicked. I dropped you to save us both.";
+// The em dash is one character (three bytes in UTF-8): the gate counts
+// characters, so the line is 87 chars / 89 bytes, well inside 140.
 
 // The gate: the sealed scorer accepts UTF-8 text of 1-140 characters that
 // is not only whitespace. Fail loudly instead of writing an invalid entry.
